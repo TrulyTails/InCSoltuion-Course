@@ -5,7 +5,20 @@
 
 int main()
 {
-    std::cout << "Hello World!\n";
+  //  std::cout << "Hello World!\n";
+
+
+	int age = 0;
+
+	printf("Please enter your age ");
+	scanf_s("%d", &age);
+
+	if (age > 21)
+		printf(" You're old enough to enter the VIP lounge");
+	else if (age > 18)
+		printf("You are old enough for the stage floor.");
+	else
+		printf("You are not old enoguh to enter the venue");
 }
 
 // Run program: Ctrl + F5 or Debug > Start Without Debugging menu
