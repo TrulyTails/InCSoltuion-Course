@@ -8,7 +8,8 @@ int main()
 	float velocity;
 	
 	float speed;
-	int trial_cnt;
+	int trial_cnt=0;
+	int relational;
 
 
 	printf("What is the name of your experiment? ");
@@ -29,19 +30,26 @@ int main()
 
 
 	speed = distance / time;
+	relational = distance > time;
 
-
+	printf("-----INPUT-----");
 	printf("EXPERIMENT NAME: %s \n", exp_name);
 	printf("DISTANCE: %f \n", distance);
 	printf("TIME: %f \n", time);
 	printf("VELOCITY: %f \n", velocity);
+	//update to a new velocity
 	velocity += 2;
-	printf("VELOCITY UPDATED: %f \n", velocity);
 	printf("\n");
 	printf("CALCULATED SPEED: %f m/s\n", speed);
+	printf("VELOCITY UPDATED: %f \n", velocity);
 
+
+	printf("RELATIONAL CHECK IS: %d \n", relational);
+
+	//add 1 to trial count.
 	trial_cnt++;
-	printf("TRIAL COUNTER AFTER INCREMENT %d", trial_cnt);
+
+	printf("TRIAL COUNTER AFTER INCREMENT: %d\n", trial_cnt);
 
 
 }
