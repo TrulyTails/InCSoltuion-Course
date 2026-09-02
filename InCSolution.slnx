@@ -6,4 +6,7 @@
   <Project Path="AgeCheckPrompt/AgeCheckPrompt.vcxproj" Id="c1ed85c0-2345-42b2-b3bc-9c4dc21a606d" />
   <Project Path="C-Template/C-Template.vcxproj" Id="f5f48bc9-b8f7-4f82-9395-110429500b7c" />
   <Project Path="InCSolution/InCSolution.vcxproj" Id="f012aa7e-8f79-4e1e-bf71-d9e01ef4a086" />
+  <Project Path="Sandbox/Sandbox.vcxproj" Id="904e1307-b027-4421-b813-381bb8284d6c" />
+  <Project Path="SimpleCalc/SimpleCalc.vcxproj" Id="e084103b-3291-4eac-b2c1-ed22f405f2cd" />
+  <Project Path="Velocity Calculator Steve S/Velocity Calculator Steve S.vcxproj" Id="fb23c113-7d19-42f5-b31f-c9dd99a01489" />
 </Solution>
