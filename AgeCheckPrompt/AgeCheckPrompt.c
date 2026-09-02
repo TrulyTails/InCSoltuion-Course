@@ -1,24 +1,24 @@
-// Chapter1Demo.cpp : This file contains the 'main' function. Program execution begins and ends there.
+// AgeCheckPrompt.cpp : This file contains the 'main' function. Program execution begins and ends there.
 //
 
-#include <iostream>
+#include <stdio.h>
 
 int main()
 {
-  //  std::cout << "Hello World!\n";
+    int age = 0;
 
+    printf("Please enter your age: ");
+    scanf_s("%d", &age);
 
-	int age = 0;
-
-	printf("Please enter your age ");
-	scanf_s("%d", &age);
-
-	if (age > 21)
-		printf(" You're old enough to enter the VIP lounge");
-	else if (age > 18)
-		printf("You are old enough for the stage floor.");
-	else
-		printf("You are not old enoguh to enter the venue");
+    if (age >= 21) {
+        printf("You're old enough for the VIP lounge!");
+    }
+    else if (age < 21 && age >= 18) {
+        printf("You're old enough to enter the venue.");
+    }
+    else {
+        printf("You are not old enough to enter the venue.");
+    }
 }
 
 // Run program: Ctrl + F5 or Debug > Start Without Debugging menu

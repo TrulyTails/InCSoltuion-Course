@@ -21,8 +21,8 @@
   <PropertyGroup Label="Globals">
     <VCProjectVersion>18.0</VCProjectVersion>
     <Keyword>Win32Proj</Keyword>
-    <ProjectGuid>{a419eb5a-c1a5-4499-93cd-c05a326b9f26}</ProjectGuid>
-    <RootNamespace>Chapter1Demo</RootNamespace>
+    <ProjectGuid>{c1ed85c0-2345-42b2-b3bc-9c4dc21a606d}</ProjectGuid>
+    <RootNamespace>AgeCheckPrompt</RootNamespace>
     <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
   </PropertyGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
@@ -139,7 +139,7 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="Chapter1Demo.cpp" />
+    <ClCompile Include="AgeCheckPrompt.c" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
