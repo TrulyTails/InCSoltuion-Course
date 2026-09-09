@@ -29,10 +29,11 @@ int main()
 
 
 
-	speed = distance / time;
+	
+	speed = speed_calculation(distance, time);
 	relational = distance > time;
 
-	printf("-----INPUT-----");
+	printf("-----INPUT-----\n\n\n");
 	printf("EXPERIMENT NAME: %s \n", exp_name);
 	printf("DISTANCE: %f \n", distance);
 	printf("TIME: %f \n", time);
@@ -41,7 +42,7 @@ int main()
 	velocity += 2;
 	printf("\n");
 	printf("CALCULATED SPEED: %f m/s\n", speed);
-	printf("VELOCITY UPDATED: %f \n", velocity);
+	printf("VELOCITY UPDATED: %f \n\n", velocity);
 
 
 	printf("RELATIONAL CHECK IS: %d \n", relational);
@@ -52,5 +53,9 @@ int main()
 	printf("TRIAL COUNTER AFTER INCREMENT: %d\n", trial_cnt);
 
 
+}
+
+float speed_calculation(float d, int t) {
+	return d / t;
 }
 
