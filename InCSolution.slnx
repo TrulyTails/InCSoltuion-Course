@@ -8,8 +8,11 @@
   <Project Path="InCSolution/InCSolution.vcxproj" Id="f012aa7e-8f79-4e1e-bf71-d9e01ef4a086" />
   <Project Path="LoginValidator/LoginValidator.vcxproj" Id="88c6249d-752e-43e0-be00-d25ece025a78" />
   <Project Path="Sandbox/Sandbox.vcxproj" Id="904e1307-b027-4421-b813-381bb8284d6c" />
+  <Project Path="science_functions/science_functions.vcxproj" Id="d5832625-77ff-4b38-b399-be5dc5878301" />
   <Project Path="SimpleCalc/SimpleCalc.vcxproj" Id="e084103b-3291-4eac-b2c1-ed22f405f2cd" />
+  <Project Path="SolarLab/SolarLab.vcxproj" Id="9332345a-a3a6-4fa2-ae8d-8d46fbe5db1b" />
   <Project Path="TemperatureAdvice/TemperatureAdvice.vcxproj" Id="bed342d3-e2c9-44b1-b3b5-628c1bf919c8" />
   <Project Path="TicketPrice/TicketPrice.vcxproj" Id="e161d06a-95d9-4e0f-9308-075fdd223ef2" />
+  <Project Path="UnitConverter/UnitConverter.vcxproj" Id="cbe31324-bee0-4123-a108-669f1cad1bc1" />
   <Project Path="Velocity Calculator Steve S/Velocity Calculator Steve S.vcxproj" Id="fb23c113-7d19-42f5-b31f-c9dd99a01489" />
 </Solution>
