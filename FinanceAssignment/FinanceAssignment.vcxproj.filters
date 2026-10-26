@@ -18,5 +18,8 @@
     <ClCompile Include="quarterly_rev.c">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="price_manager.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>
