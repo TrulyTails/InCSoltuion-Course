@@ -5,15 +5,17 @@
   </Configurations>
   <Project Path="AgeCheckPrompt/AgeCheckPrompt.vcxproj" Id="c1ed85c0-2345-42b2-b3bc-9c4dc21a606d" />
   <Project Path="C-Template/C-Template.vcxproj" Id="f5f48bc9-b8f7-4f82-9395-110429500b7c" />
+  <Project Path="CS_Assignment_Pointers/CS_Assignment_Pointers.vcxproj" Id="d60245b6-30c1-4e74-8812-e23b2a399d73" />
   <Project Path="FinanceAssignment/FinanceAssignment.vcxproj" Id="f9ddb112-61b2-44b7-88d0-fda7e0bcf6b5" />
   <Project Path="geometry/geometry.vcxproj" Id="508ccef7-484f-48f8-b493-d2c3464b3520" />
-  <Project Path="InCSolution/InCSolution.vcxproj" Id="f012aa7e-8f79-4e1e-bf71-d9e01ef4a086" />
   <Project Path="LoginValidator/LoginValidator.vcxproj" Id="88c6249d-752e-43e0-be00-d25ece025a78" />
   <Project Path="Sandbox/Sandbox.vcxproj" Id="904e1307-b027-4421-b813-381bb8284d6c" />
+  <Project Path="science_analysis/science_analysis.vcxproj" Id="0e08902c-cd0b-4ad5-a026-27b150892a95" />
   <Project Path="science_functions/science_functions.vcxproj" Id="d5832625-77ff-4b38-b399-be5dc5878301" />
   <Project Path="SimpleCalc/SimpleCalc.vcxproj" Id="e084103b-3291-4eac-b2c1-ed22f405f2cd" />
   <Project Path="SolarLab/SolarLab.vcxproj" Id="9332345a-a3a6-4fa2-ae8d-8d46fbe5db1b" />
   <Project Path="TemperatureAdvice/TemperatureAdvice.vcxproj" Id="bed342d3-e2c9-44b1-b3b5-628c1bf919c8" />
+  <Project Path="thermal_probe.c/thermal_probe.c.vcxproj" Id="ab7cc2ee-8ead-4ab4-8fce-de1de184cde8" />
   <Project Path="TicketPrice/TicketPrice.vcxproj" Id="e161d06a-95d9-4e0f-9308-075fdd223ef2" />
   <Project Path="UnitConverter/UnitConverter.vcxproj" Id="cbe31324-bee0-4123-a108-669f1cad1bc1" />
   <Project Path="Velocity Calculator Steve S/Velocity Calculator Steve S.vcxproj" Id="fb23c113-7d19-42f5-b31f-c9dd99a01489" />
