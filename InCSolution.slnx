@@ -8,6 +8,7 @@
   <Project Path="CS_Assignment_Pointers/CS_Assignment_Pointers.vcxproj" Id="d60245b6-30c1-4e74-8812-e23b2a399d73" />
   <Project Path="FinanceAssignment/FinanceAssignment.vcxproj" Id="f9ddb112-61b2-44b7-88d0-fda7e0bcf6b5" />
   <Project Path="geometry/geometry.vcxproj" Id="508ccef7-484f-48f8-b493-d2c3464b3520" />
+  <Project Path="Lab_Pointers+Science/Lab_Pointers+Science.vcxproj" Id="2d0f4bcf-54c6-46b3-b1cb-691077286153" />
   <Project Path="LoginValidator/LoginValidator.vcxproj" Id="88c6249d-752e-43e0-be00-d25ece025a78" />
   <Project Path="Sandbox/Sandbox.vcxproj" Id="904e1307-b027-4421-b813-381bb8284d6c" />
   <Project Path="science_analysis/science_analysis.vcxproj" Id="0e08902c-cd0b-4ad5-a026-27b150892a95" />
